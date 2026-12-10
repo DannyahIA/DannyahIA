@@ -10,6 +10,8 @@
 
 _I build production backend systems and care about the architecture that keeps them maintainable — Clean Architecture, hexagonal design, and tests that actually run._
 
+**Open to remote backend roles · Relocation: Canada, UK, EU**
+
 </div>
 
 <br><br>
@@ -20,17 +22,19 @@ _I build production backend systems and care about the architecture that keeps t
 
 </div>
 
+**[Argus](https://github.com/DannyahIA/argus) — Autonomous Code Review Agent** · `Go` `Ollama` `Gemini`
+
+A CLI that reviews a repository the way a senior engineer would: deterministic static checks first (`go vet`, `go test`, long functions, missing tests, leftover TODOs), then an LLM pass over the most relevant files, and a Markdown report with findings by severity — each one with file, line, and a concrete suggestion. Read-only by design: it never modifies the reviewed repository. Zero external dependencies, pluggable LLM (Ollama local by default, Gemini by API), unit tests and CI green.
+
 **[Hermes](https://github.com/DannyahIA/hermes) — Personal Finance Platform** · `TypeScript` `Next.js` `PostgreSQL` `Drizzle ORM`
 
-A modular monolith built on Clean Architecture and hexagonal (ports & adapters) principles: a framework-independent domain core, isolated use cases per module, and repository interfaces implemented by swappable infrastructure adapters. The financial domain is modeled with value objects and invariants — currency-safe money arithmetic, double-entry transfers, and Price (French) loan amortization with cent-level rounding correction. Covered by a 37-file test suite using fake repositories, so the whole application layer runs with no database. Architecture, domain, and conventions are documented in `/docs` as the project's source of truth.
+A modular monolith built on Clean Architecture and hexagonal (ports & adapters) principles: a framework-independent domain core, isolated use cases per module, and repository interfaces implemented by swappable infrastructure adapters. The financial domain is modeled with value objects and invariants — currency-safe money arithmetic, double-entry transfers, and Price (French) loan amortization with cent-level rounding correction. 12 modules, 66 use cases, covered by a 140-file test suite using fake repositories, so the whole application layer runs with no database. Architecture, domain, and conventions are documented in `/docs` as the project's source of truth.
 
-**[Nexus](https://github.com/DannyahIA/nexus) — Distributed Communication & Workflow Platform** · `Go` `Cassandra` `NATS JetStream` `WebRTC` `Kubernetes`
+**[ai-daily-resume](https://github.com/DannyahIA/ai-daily-resume) — AI Daily Work Summaries** · `Python` `Gemini`
 
-~8k LOC of Go: an event-driven backend combining real-time chat and voice channels (WebRTC/Pion SFU), Cassandra for multi-datacenter storage, and NATS JetStream for messaging — containerized with Docker and Kubernetes, with a Prometheus/Grafana stack. Development was deliberately paused once the scope outgrew what was sustainable to maintain solo. Still the best place to read how I approach distributed architecture.
+A desktop agent that monitors screen activity, understands the context with an LLM, and generates a daily summary of what was actually worked on. GUI, installer, and configuration included — a usable product, not a notebook demo.
 
-**[dynamic-json-converter](https://github.com/DannyahIA/dynamic-json-converter)** · `Object Pascal` `RTTI`
-
-A runtime JSON-to-object mapper for Delphi using RTTI reflection — primitives, dates, and nested dynamic arrays. Built from sparse documentation and iteration, without AI assistance or an existing reference implementation.
+**[Nexus](https://github.com/DannyahIA/nexus) — archived, Dec 2026.** A distributed communication & workflow platform (Go, Cassandra, NATS JetStream, WebRTC SFU, Kubernetes). Discontinued because its scope outgrew what was sustainable to maintain solo; the code and its 37k-character README are preserved as a record of the architecture and what was learned.
 
 <br>
 
@@ -57,13 +61,10 @@ Right tool for the job, with a bias toward performance and long-lived codebases.
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white)
 
-### Frontend
+### Also Worked With
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Also Worked With
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Object Pascal](https://img.shields.io/badge/Object%20Pascal-E62431?style=for-the-badge&logo=delphi&logoColor=white)
@@ -78,9 +79,10 @@ Right tool for the job, with a bias toward performance and long-lived codebases.
 
 </div>
 
+- **Argus** — v1 shipped (Dec 2026): Go CLI, static checks + pluggable LLM, Markdown reports, CI green. Next: a dependency graph so the LLM gets codebase context before reviewing, starting with Go.
 - **Hermes** — actively building it out: more of the financial domain, and a conversational entry channel for logging transactions.
-- **DevOps & infrastructure** — designing CI/CD pipelines and taking on more infrastructure ownership at work, on top of the Docker/Kubernetes work in Nexus. Completed the DevOps & MLOps track (~80h) at Hyperskill/JetBrains Academy.
-- **Applied LLMs** — integrating local LLMs and autonomous agents into production engineering workflows: code review, error reduction, and internal automation. Also poking at 4-bit quantization on the side.
+- **Applied LLMs** — local LLMs and autonomous agents in production engineering workflows: code review, error reduction, and internal automation.
+- **DevOps & infrastructure** — CI/CD pipelines and infrastructure ownership at work, on top of the Docker/Kubernetes work in Nexus. Completed the DevOps & MLOps track (~80h) at Hyperskill/JetBrains Academy.
 - **Longer term** — CKAD (Certified Kubernetes Application Developer) is on the roadmap once the Kubernetes work goes deeper.
 
 <br><br>
@@ -106,8 +108,4 @@ I'm always open to new challenges and collaborations.
 
 <div align="center">
     <img src="https://github.com/DannyahIA/DannyahIA/blob/output/snake.svg" alt="github contribution snake animation" />
-</div>
-
-<div align="center">
-    <img src="https://komarev.com/ghpvc/?username=DannyahIA&label=Profile%20views&color=0e75b6&style=flat" alt="DannyahIA" />
 </div>
